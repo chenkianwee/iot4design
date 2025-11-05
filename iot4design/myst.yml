@@ -1,0 +1,43 @@
+version: 1
+project:
+  title: IoT4Design
+  authors:
+    - name: Kian Wee Chen
+  github: executablebooks/jupyter-book
+  exports:
+    - format: pdf
+      template: plain_latex_book
+      output: exports/book.pdf
+  toc:
+    - file: docs/intro.md
+    - title: Tutorial
+      children:
+        - file: docs/01_tutorial/01stapi.md
+        - file: docs/01_tutorial/02stapi.md
+        - file: docs/01_tutorial/03stapi.md
+        - file: docs/01_tutorial/04stapi.md
+    - title: How to wire sensors with Particle.io
+      children:
+        - file: docs/02_particle/01_particleio_register.md
+        - file: docs/02_particle/02_sht31.md
+        - file: docs/02_particle/03_t6713.md
+        - file: docs/02_particle/04_scd30.md
+        - file: docs/02_particle/05_sonic_etape.md
+        - file: docs/02_particle/06_ec_ph.md
+        - file: docs/02_particle/07_ge2102.md
+        - file: docs/02_particle/08_fl408_flow.md
+        - file: docs/02_particle/09_mlx90614.md
+        - file: docs/02_particle/10_ts2591.md
+        - file: docs/02_particle/11_revc.md
+        - file: docs/02_particle/12_revp.md
+        - file: docs/02_particle/13_fluxteq.md
+        - file: docs/02_particle/14_fs3000_airvel.md
+    - title: How to wire sensors with ESP32
+      children:
+        - file: docs/03_esp32/01_scd30.md
+        - file: docs/03_esp32/02_mpython.md
+        - file: docs/03_esp32/03_secure_mpython.md
+site:
+  options:
+    folders: true
+  template: book-theme
